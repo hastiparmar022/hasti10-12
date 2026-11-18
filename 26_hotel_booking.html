@@ -1,0 +1,84 @@
+<html>
+    <head>
+        <title>hotel booking system</title>
+    </head>
+    <body>
+        <h1 align="center">Royal Place Hotel</h1>
+        <hr>
+        <h2>rooms information</h2>
+        <table border="1" cellpadding="12">
+            <tr>
+                <th>room type</th>
+                <th>capacity</th>
+                <th>price/night</th>
+                <th>facilities</th>
+            </tr>
+            <tr>
+                <td>
+                    standard
+                </td>
+                <td>2 person</td>
+                <td>2,500</td>
+                <td>wifi,tv</td>
+            </tr>
+            <tr>
+                <td>delux</td>
+                <td>5 person</td>
+                <td>7,500</td>
+                <td>wifi,tv,ac,breakfast</td>
+            </tr>
+        </table>
+        <hr>
+        <h2>
+            book your room
+        </h2>
+        <form>
+            <h2>guest details</h2>
+            <label>full name:</label>
+            <input tye="text" required>
+            <br><br>
+            <label>email:</label>
+            <input tye="email" required>
+            <br><br>
+            <label>mobile no:</label>
+            <input tye="tel" required>
+            <br><br>
+            <label>check-in:</label>
+            <input tye="date" required>
+            <br><br>
+            <label>check-out:</label>
+            <input tye="date" required>
+            <br><br>
+            <label>adults:</label>
+            <input tye="number" min="1" max="7">
+            <br><br>
+            <label>childerens:</label>
+            <input type="number" min="0" max="4">
+            <br>
+            <br>
+            <h2>
+                rooms selecion
+            </h2>
+            <select>
+                <option>select room</option>
+                <option>standard</option>
+                <option>deluxe</option>
+                <option>suite</option>
+            </select>
+            <h2>
+                additional services
+            </h2>
+            <input tye="checkbox">breakfast
+            <br>
+             <input tye="checkbox">airport pickup
+            <br>
+             <input tye="checkbox">laundry
+            <br>
+             <input tye="checkbox">extra bed
+            <br><br>
+             <input tye="submit" value="book now">
+            <br>
+
+        </form>
+    </body>
+</html>
