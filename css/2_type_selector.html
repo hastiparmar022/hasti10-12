@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>type & universal selector</title>
+    <style>
+        /*universal selector*/
+        *{
+            margin:0px;
+            padding:0px;
+        }
+        section{
+            /*background-color*/
+            background-color: aqua;
+            /*apply border-all side*/
+            border:1px solid black;
+            /*apply gap between the parents*/
+            padding:10px;
+        }
+        article{
+            background-color: cadetblue;
+            padding:10px;
+            border: 2px solid white;
+            border-radius: 20px;
+            font-size:36px;
+            text-align: center;
+            box-shadow: 5px 5px 5px white;
+            text-shadow:3px 3px 3px black;
+         }
+         footer{
+            font-size: 30px;
+            text-align:right;
+            font-family: cursive;
+         }
+    </style>
+</head>
+<body>
+    <section>
+        <article>
+            <header>
+                <h1>the dream of web developer</h1>
+            </header>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Libero omnis hic excepturi suscipit, culpa tenetur cupiditate nobis tempora mollitia dolorem accusamus vero! Vero iure eligendi minima ad ex dicta quisquam.</p>
+            <footer>
+                <div>written by:A.I</div>
+            </footer>
+        </article>
+        <article>
+            <header>
+                <h1>the dream of flutter developer</h1>
+            </header>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, soluta repellendus dolores asperiores maxime quia consectetur laborum magnam? Ullam amet voluptatibus maxime aut esse mollitia sint praesentium doloremque ex cumque?</p>
+            <footer>
+                <div>written by A.I</div>
+            </footer>
+        </article>
+    </section>
+    
+</body>
+</html>
